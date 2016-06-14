@@ -54,7 +54,7 @@
     })`
 
 ps远程参数说明，如果是获取省份列表发给服务器的数据是空，如果是获取地市或区县列表会把对应父节点的json数据作为参数发送服务器：
-ajaxConfig: {
+`ajaxConfig: {
                 // 使用ajax远程数据时配置
                 url: null, // 远程数据地址
                 responseDataTemplate: {
@@ -63,4 +63,4 @@ ajaxConfig: {
                     districtCode: "districtCode",
                     districtName: "districtName"
                 }
-            }
+            }`
